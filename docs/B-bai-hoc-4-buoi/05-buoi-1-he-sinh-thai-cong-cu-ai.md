@@ -80,7 +80,7 @@ Buổi này có hai cấp độ. Bạn chỉ cần hoàn thành phần **Cơ b�
 flowchart TD
     A["Chọn một chủ đề rộng"] --> B["Tìm tài liệu tổng quan bằng Perplexity"]
     B --> C["Đọc và tổng hợp bằng NotebookLM hoặc Gemini hoặc Claude Code"]
-    C --> D["Sàng lọc và nhóm bài theo theme"]
+    C --> D["Sàng lọc và nhóm bài theo chủ đề nghiên cứu"]
     D --> E["Xác định research gap"]
     E --> F["Kiểm chứng nguồn bằng Google Scholar và DOI"]
     F --> G["Research gap có nguồn thật"]
@@ -201,22 +201,23 @@ cứu, ĐẠT/LOẠI, Lý do. Với bài bị loại, nêu rõ vi phạm tiêu c
 
 > 🔧 **Nếu kết quả của bạn khác:** Claude có thể chưa đọc đúng file. Nhắc lại đường dẫn `du-lieu-mau/abstracts/`, hoặc hỏi thẳng "Vì sao bài X bị loại?" để hiểu lý do.
 
-### Bước 4 — Tổng hợp các bài đạt theo chủ đề (theme)
+### Bước 4 — Tổng hợp các bài đạt theo chủ đề nghiên cứu
 
 Tiếp tục trong **Claude Code**:
 
 ```text
-Với 7 bài đã ĐẠT ở bước trước, hãy tổng hợp theo theme. Nhóm các bài có cùng
-hướng nghiên cứu lại. Với mỗi theme: nêu phát hiện chung, điểm đồng thuận,
-điểm mâu thuẫn (nếu có), và bài nào thuộc theme đó. Trình bày bằng bảng.
+Với 7 bài đã ĐẠT ở bước trước, hãy tổng hợp theo chủ đề nghiên cứu. Nhóm các
+bài có cùng hướng nghiên cứu lại. Với mỗi chủ đề nghiên cứu: nêu phát hiện
+chung, điểm đồng thuận, điểm mâu thuẫn (nếu có), và bài nào thuộc chủ đề nghiên
+cứu đó. Trình bày bằng bảng.
 ```
 
-> ✅ **Kết quả mong đợi:** vài theme như "ý định/chấp nhận sử dụng", "tác động đến động lực và kết quả học tập", "liêm chính học thuật", "góc nhìn giảng viên"… kèm các mã bài được gán vào từng theme.
+> ✅ **Kết quả mong đợi:** vài chủ đề nghiên cứu như "ý định/chấp nhận sử dụng", "tác động đến động lực và kết quả học tập", "liêm chính học thuật", "góc nhìn giảng viên"… kèm các mã bài được gán vào từng chủ đề nghiên cứu.
 
 ### Bước 5 — Phát biểu một research gap
 
 ```text
-Dựa trên phần tổng hợp theme, hãy chỉ ra 3–4 khoảng trống nghiên cứu (research
+Dựa trên phần tổng hợp chủ đề nghiên cứu, hãy chỉ ra 3–4 khoảng trống nghiên cứu (research
 gap) rõ ràng. Với mỗi gap: (1) mô tả khoảng trống; (2) cho biết nó xuất phát từ
 bài nào; (3) gợi ý một câu hỏi nghiên cứu có thể lấp khoảng trống đó.
 ```
@@ -328,7 +329,7 @@ flowchart LR
 
 ## 📝 Phần 4 — Bài tập về nhà
 
-Mục tiêu: làm chắc lại quy trình từ abstract đến research gap, và bắt đầu gắn nó với **đề tài thật** của bạn. Dữ liệu vẫn là bộ 10 abstract trong `du-lieu-mau/abstracts/`. Đáp án để tự chấm nằm trong `du-lieu-mau/abstracts/DE_BAI_THUC_HANH.md`.
+Mục tiêu: làm chắc lại quy trình từ abstract đến research gap, và bắt đầu gắn nó với **đề tài thật** của bạn. Dữ liệu vẫn là bộ 10 abstract trong `du-lieu-mau/abstracts/`. Đề bài chi tiết nằm trong `du-lieu-mau/abstracts/de-bai.md`; đáp án để tự chấm nằm trong `du-lieu-mau/abstracts/dap-an-tu-cham.md`.
 
 > ⏱️ Tổng thời lượng ước tính: 60–90 phút.
 

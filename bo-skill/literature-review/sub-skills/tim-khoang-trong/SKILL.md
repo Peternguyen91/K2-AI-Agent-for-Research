@@ -5,41 +5,94 @@ description: >
   liệu để nêu khoảng trống lý thuyết, phương pháp, bối cảnh hoặc dữ liệu.
 ---
 
-# Tìm khoảng trống nghiên cứu có căn cứ
+# Phát hiện khoảng trống nghiên cứu từ ma trận tài liệu
 
 ## Mục Tiêu
 
-Giúp người dùng tổng hợp tài liệu để nêu khoảng trống lý thuyết, phương pháp, bối cảnh
-hoặc dữ liệu theo cách rõ ràng, từng bước, phù hợp học viên viết luận án tiến sĩ bằng
-tiếng Việt.
+Từ ma trận tổng hợp tài liệu, phát hiện khoảng trống nghiên cứu **có căn cứ**
+(không phán đoán mơ hồ) và phát biểu thành gap statement dẫn thẳng tới câu hỏi
+nghiên cứu. Sub-skill này tập trung vào tổng hợp **từ ma trận**; nó bổ trợ cho
+`critical-review/tim-research-gap` nhưng lấy bằng chứng trực tiếp từ các cột của
+ma trận tài liệu.
 
-## Đầu Vào Tối Thiểu
+## Khi Nào Dùng
 
-Khi thiếu thông tin, hỏi tối đa 3 câu:
+- Khi đã có ma trận tổng hợp và bảng đếm tần suất, cần rút ra khoảng trống.
+- Khi cần biện minh "tại sao đề tài này đáng làm" bằng bằng chứng từ tài liệu.
+- Khi cần chuyển khoảng trống thành câu hỏi/mục tiêu nghiên cứu cụ thể.
 
-1. Đề tài, lĩnh vực và bối cảnh nghiên cứu là gì?
-2. Người dùng đã có tài liệu, dữ liệu, bản nháp hoặc yêu cầu của trường chưa?
-3. Kết quả mong muốn là bảng, dàn ý, đoạn văn, checklist hay kế hoạch hành động?
+## Nội Dung Chuyên Môn
 
-## Quy Trình
+### 1. Đọc ma trận theo 6 loại khoảng trống
 
-1. Làm rõ mục tiêu và phạm vi nhiệm vụ.
-2. Kiểm tra dữ liệu đầu vào, nguồn hoặc bản nháp người dùng cung cấp.
-3. Thực hiện nhiệm vụ theo từng bước nhỏ, giải thích bằng tiếng Việt dễ hiểu.
-4. Đánh dấu điểm cần kiểm tra lại thay vì tự bịa nguồn, số liệu hoặc quy định.
-5. Kết thúc bằng checklist ngắn để người dùng tự kiểm tra trước khi nộp.
+Mỗi loại gap soi vào một (vài) cột cụ thể của ma trận:
 
-## Checklist Chất Lượng
+| Loại khoảng trống | Soi cột nào trong ma trận | Câu hỏi kiểm tra |
+|---|---|---|
+| Lý thuyết | Lý thuyết nền | Khung nào chưa được áp dụng/tích hợp? |
+| Bối cảnh | Bối cảnh (quốc gia, ngành) | Bối cảnh VN/ngành cụ thể nào còn thiếu? |
+| Phương pháp | Phương pháp, mẫu | Thiết kế nào chưa thử (dọc, hỗn hợp…)? Mẫu nào còn thiếu? |
+| Biến | Biến/khái niệm | Biến trung gian/điều tiết/kết quả nào bị bỏ qua? |
+| Mâu thuẫn kết quả | Kết quả chính | Các bài cho kết quả trái ngược chưa được giải thích? |
+| Thời gian | Bối cảnh + năm | Bối cảnh mới (ví dụ AI tạo sinh) làm kết quả cũ cần kiểm lại? |
 
-- [ ] Kết quả bám đúng đề tài và giai đoạn nghiên cứu.
-- [ ] Thuật ngữ tiếng Anh, nếu có, được giải thích bằng tiếng Việt.
-- [ ] Không tạo nguồn giả, DOI giả, số liệu giả hoặc yêu cầu không có căn cứ.
-- [ ] Có nêu rõ điểm cần người dùng hoặc giảng viên xác nhận thêm.
-- [ ] Kết quả có thể dùng tiếp trong skill chính `literature-review`.
+### 2. Bốn dấu hiệu khoảng trống đọc được trực tiếp từ ma trận
 
-## Kết Quả Đề Xuất
+1. **Ô trống / cột thưa**: một loại bối cảnh, biến hoặc phương pháp gần như không
+   xuất hiện trong cột tương ứng → khoảng trống tiềm năng.
+2. **Mâu thuẫn kết quả**: cùng quan hệ, bài A dương, bài B âm/không ý nghĩa, chưa
+   ai giải thích điều kiện ranh giới → gap về điều tiết/bối cảnh.
+3. **Thiếu bối cảnh Việt Nam**: bảng đếm cho thấy phần lớn bằng chứng đến từ bối
+   cảnh phương Tây, rất ít hoặc không có dữ liệu VN.
+4. **Bão hòa một phía**: một khung lý thuyết hoặc một thiết kế lặp lại quá nhiều,
+   các hướng khác chưa được thử.
 
-- Bảng hoặc dàn ý theo nhiệm vụ.
-- Gợi ý chỉnh sửa hoặc bước tiếp theo.
-- Checklist kiểm tra nhanh.
-- Gợi ý lưu kết quả vào `kho-tri-thuc/outputs` nếu là sản phẩm quan trọng.
+### 3. Mẫu bảng tổng hợp khoảng trống (bằng chứng → gap)
+
+| Loại gap | Bằng chứng từ ma trận | Phát biểu khoảng trống |
+|---|---|---|
+| Bối cảnh | 11/12 bài ở Mỹ/EU, 0 bài VN | Chưa có bằng chứng về quan hệ X–Y trong bối cảnh ĐH Việt Nam |
+| Biến | Không bài nào xét vai trò điều tiết của Z | Vai trò điều tiết của Z trong quan hệ X–Y chưa được kiểm định |
+| Mâu thuẫn | Nguyen 2023 dương, Smith 2021 không ý nghĩa | Điều kiện làm quan hệ X–Y thay đổi chưa được làm rõ |
+
+### 4. Từ gap → câu hỏi nghiên cứu
+
+Mỗi gap statement nên đẻ ra ít nhất một câu hỏi nghiên cứu cụ thể:
+
+```text
+Khoảng trống: Vai trò điều tiết của Z trong quan hệ X–Y chưa được kiểm định,
+              đặc biệt trong bối cảnh đại học Việt Nam.
+→ Câu hỏi NC: Biến Z có điều tiết quan hệ giữa X và Y ở sinh viên đại học
+              Việt Nam hay không, và theo chiều nào?
+```
+
+### 5. Khung viết đoạn "khoảng trống" trong luận án
+
+1. Tài liệu đã làm được gì (tóm tắt đồng thuận, dẫn nhiều nguồn).
+2. Còn thiếu/mâu thuẫn ở đâu (gap, kèm bằng chứng từ ma trận).
+3. Vì sao khoảng trống đó quan trọng (đóng góp lý thuyết/thực tiễn).
+4. Đề tài này lấp khoảng trống bằng cách nào (câu hỏi/mục tiêu nghiên cứu).
+
+## Quy Trình Các Bước
+
+1. Nhận ma trận, bảng đếm tần suất và danh sách mâu thuẫn từ `ma-tran-tai-lieu`.
+2. Soi từng loại trong 6 loại khoảng trống vào cột tương ứng của ma trận.
+3. Quét 4 dấu hiệu (ô trống, mâu thuẫn, thiếu bối cảnh VN, bão hòa một phía).
+4. Lập bảng tổng hợp khoảng trống: gắn mỗi gap với bằng chứng cụ thể.
+5. Chuyển mỗi gap thành câu hỏi/mục tiêu nghiên cứu.
+6. Viết đoạn "khoảng trống" theo khung 4 ý cho chương tổng quan.
+
+## Đầu Ra
+
+- Bảng tổng hợp khoảng trống (loại gap, bằng chứng từ ma trận, phát biểu gap).
+- Tập câu hỏi/mục tiêu nghiên cứu suy ra từ các gap.
+- Đoạn văn "khoảng trống nghiên cứu" cho chương 2.
+
+## Lưu Ý Liêm Chính
+
+- Mỗi khoảng trống phải gắn với **bằng chứng thật** từ ma trận; không phát biểu
+  "chưa ai nghiên cứu" nếu thực ra chỉ là chưa tìm thấy do search còn hẹp.
+- Phân biệt "thiếu trong tập bài đã chọn" với "thiếu trong toàn bộ y văn"; nếu
+  phạm vi tìm kiếm hạn chế, ghi rõ để tránh thổi phồng gap.
+- Không biến mong muốn cá nhân thành gap; gap phải đứng vững trước phản biện của
+  giảng viên dựa trên tài liệu đã tổng hợp.

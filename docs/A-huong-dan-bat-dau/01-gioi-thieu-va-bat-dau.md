@@ -75,20 +75,17 @@ Diễn giải từng bước:
 
 ```
 .
-├── README.md
-├── huong-dan/            # Tài liệu từng bước cho học viên
-├── skills/               # 8 kỹ năng AI để nạp vào Claude
-├── kho-tri-thuc/         # Nơi lưu tri thức nghiên cứu có cấu trúc
-├── lo-trinh-nang-cap/    # Cấp độ học, nâng cấp và phát triển sub-skill
-├── phat-hanh/            # Hướng dẫn và file zip phát hành cho học viên
-└── tai-lieu-hoc-tap/     # Slide, dữ liệu mẫu, bài tập và tài liệu lớp học
-    ├── giao-trinh/       # Giáo trình 4 buổi: giáo án, cẩm nang, bài tập, tài liệu mẫu
-    └── du-lieu-mau/      # Dữ liệu giả lập để học viên thực hành
+├── README.md                  # Trang giới thiệu tổng quan
+├── docs/                      # Toàn bộ tài liệu đào tạo (file này nằm trong đây)
+│   ├── 00-doc-truoc-tien.md   # Mục lục, đọc trước tiên
+│   ├── A-huong-dan-bat-dau/   # Bài 01–04: giới thiệu, cài đặt, thuật ngữ, sổ tay skill
+│   ├── B-bai-hoc-4-buoi/      # Buổi 1 → Buổi 4
+│   └── C-tai-lieu-tham-khao/  # Bài 09 + đề cương mẫu
+├── bo-skill/                  # 8 kỹ năng AI (mỗi kỹ năng có SKILL.md + thư mục sub-skills)
+└── du-lieu-mau/               # Dữ liệu giả lập để thực hành (abstracts, khảo sát, template)
 ```
 
-> 📝 Bản đã sắp xếp để chia sẻ qua Google Drive (kèm file Word) nằm trong thư mục `ban-drive/`.
-
-> ⚠️ **Lưu ý:** Giữ nguyên tên thư mục `skills` vì nhiều ứng dụng AI nhận diện kỹ năng theo cấu trúc này. Khi gửi cho học viên dùng Claude, ưu tiên dùng **8 file zip riêng** trong `phat-hanh/skills-claude/`.
+> ⚠️ **Lưu ý:** Giữ nguyên tên hai thư mục `bo-skill` và `du-lieu-mau`. Các câu lệnh trong bài học trỏ tới đúng hai tên này; nếu đổi tên, câu lệnh sẽ sai đường dẫn. Khi nạp skill vào Claude, bạn chép các thư mục con trong `bo-skill/` vào `~/.claude/skills/` (xem [Bài 02](02-cai-dat-va-hieu-ai-agent.md)).
 
 ### 🛠️ 8 Kỹ Năng Chính
 
@@ -135,7 +132,7 @@ flowchart TD
     C3 --> C4["Cấp 4 — Giảng viên hoặc trợ giảng<br/>Nâng cấp skill và phát triển sub-skill"]
 ```
 
-> 📖 Xem chi tiết trong thư mục `lo-trinh-nang-cap`.
+> 📖 Xem chi tiết trong thư mục `docs/`.
 
 ### ✅ Nguyên Tắc Quan Trọng
 
@@ -156,7 +153,7 @@ Nếu học viên chưa biết GitHub, hãy gửi hướng dẫn 6 bước sau:
 3. Chọn **Download ZIP**.
 4. Giải nén.
 5. Mở `README.md`.
-6. Làm theo thư mục `huong-dan`.
+6. Làm theo thư mục `docs`.
 
 ---
 
@@ -188,16 +185,16 @@ Trước khi cài đặt, bạn nên có:
 
 | Giai đoạn | Tài liệu cần đọc | Skill nên dùng |
 |----|----|----|
-| Mới bắt đầu | `00_BAT_DAU_TU_DAY.md` | Chưa cần dùng skill |
-| Hiểu cơ chế AI | `10_AI_AGENT_VA_SUB_AGENT.md` | Chưa cần dùng skill |
-| Cài đặt | `01_CAI_DAT.md` | Chưa cần dùng skill |
-| Lập kế hoạch nghiên cứu | `02_LO_TRINH_HOC.md` | `research-framework` |
-| Tìm tài liệu | `03_PHUONG_PHAP_LAM_VIEC.md` | `literature-review` |
-| Thiết kế nghiên cứu | `03_PHUONG_PHAP_LAM_VIEC.md` | `methodology-design` |
-| Phân tích dữ liệu | `04_CACH_DUNG_SKILL.md` | `data-analysis` |
-| Viết luận án | `04_CACH_DUNG_SKILL.md` | `academic-writing` |
-| Kiểm tra chuẩn luận án tiếng Việt | `09_CHUAN_LUAN_AN_TIEN_SI_VIET_NAM.md` | `academic-writing` |
-| Chuẩn bị bảo vệ | `04_CACH_DUNG_SKILL.md` | `defense-prep` |
+| Mới bắt đầu | [Bài 01 — Giới thiệu & Bắt đầu](01-gioi-thieu-va-bat-dau.md) | Chưa cần dùng skill |
+| Hiểu cơ chế AI | [Bài 02 — Cài đặt & Hiểu AI Agent](02-cai-dat-va-hieu-ai-agent.md) | Chưa cần dùng skill |
+| Cài đặt | [Bài 02 — Cài đặt & Hiểu AI Agent](02-cai-dat-va-hieu-ai-agent.md) | Chưa cần dùng skill |
+| Lập kế hoạch nghiên cứu | [Bài 01 — Giới thiệu & Bắt đầu](01-gioi-thieu-va-bat-dau.md) | `research-framework` |
+| Tìm tài liệu | [Bài 04 — Sổ tay 8 Skill](04-so-tay-su-dung-skill.md) | `literature-review` |
+| Thiết kế nghiên cứu | [Bài 04 — Sổ tay 8 Skill](04-so-tay-su-dung-skill.md) | `methodology-design` |
+| Phân tích dữ liệu | [Bài 04 — Sổ tay 8 Skill](04-so-tay-su-dung-skill.md) | `data-analysis` |
+| Viết luận án | [Bài 04 — Sổ tay 8 Skill](04-so-tay-su-dung-skill.md) | `academic-writing` |
+| Kiểm tra chuẩn luận án tiếng Việt | [Bài 09 — Tài liệu tham khảo](../C-tai-lieu-tham-khao/09-tai-lieu-tham-khao.md) | `academic-writing` |
+| Chuẩn bị bảo vệ | [Bài 04 — Sổ tay 8 Skill](04-so-tay-su-dung-skill.md) | `defense-prep` |
 
 ### 🤔 Cách nghĩ đúng khi dùng skill
 
@@ -247,15 +244,15 @@ Diễn giải 5 dòng:
 
 > 👨‍🏫 Khóa học dạy theo hình thức **có giảng viên hướng dẫn trực tiếp**. Mỗi buổi gồm phần giảng viên làm mẫu (demo) và phần học viên tự thực hành.
 
-### Khóa học này khác gì phần `huong-dan`?
+### Khóa học này khác gì phần `docs`?
 
 | Tài liệu | Vai trò |
 |----|----|
-| Thư mục `huong-dan/` | Cẩm nang nền tảng: thuật ngữ, khái niệm agent, cách dùng từng skill. Đọc bất cứ lúc nào. |
-| Thư mục `giao-trinh/` (tài liệu này) | Lịch trình lớp học 4 buổi: làm gì, theo thứ tự nào, nộp gì. |
+| Thư mục `docs/A-huong-dan-bat-dau/` | Cẩm nang nền tảng: thuật ngữ, khái niệm agent, cách dùng từng skill. Đọc bất cứ lúc nào. |
+| Thư mục `docs/B-bai-hoc-4-buoi/` (tài liệu này) | Lịch trình lớp học 4 buổi: làm gì, theo thứ tự nào, nộp gì. |
 | Thư mục `du-lieu-mau/` | Dữ liệu giả lập để thực hành an toàn. |
 
-> 📖 Trước buổi 1, học viên nên đọc nhanh `10_AI_AGENT_VA_SUB_AGENT` và `08_THUAT_NGU_CO_BAN`.
+> 📖 Trước buổi 1, học viên nên đọc nhanh [Bài 02 — Cài đặt & Hiểu AI Agent](02-cai-dat-va-hieu-ai-agent.md) và [Bài 03 — Thuật ngữ & Cách dùng Skill](03-thuat-ngu-va-cach-dung-skill.md).
 
 ### 🧰 Công cụ trung tâm
 
@@ -278,7 +275,7 @@ Khóa học lấy **VS Code + Claude Code** làm nơi làm việc chính, vì đ
 
 ### ⏰ Cần chuẩn bị trước khóa
 
-Học viên cần làm xong phần `00_CHUAN_BI_TRUOC_KHOA` **trước buổi 1** (checklist ngắn). Hướng dẫn cài đặt từng bước — VS Code + Claude Code, nạp skill, Git, Python — nằm trong `00_CAI_DAT_CHI_TIET`.
+Học viên cần làm xong phần chuẩn bị **trước buổi 1** (checklist ngắn) — xem [Bài 01 — Giới thiệu & Bắt đầu](01-gioi-thieu-va-bat-dau.md). Hướng dẫn cài đặt từng bước — VS Code + Claude Code, nạp skill, Git, Python — nằm trong [Bài 02 — Cài đặt & Hiểu AI Agent](02-cai-dat-va-hieu-ai-agent.md).
 
 > ⚠️ Đây là bước **tốn thời gian nhất** nên cần làm sớm, tốt nhất có trợ giảng hỗ trợ.
 
@@ -318,21 +315,21 @@ Kết thúc khóa, học viên có thể:
 
 Đây là **checklist ngắn** để học viên chuẩn bị trước buổi 1.
 
-> 🔧 Cần hướng dẫn cài đặt từng bước (VS Code + Claude Code, nạp skill, Git, Python/uv)? Xem `00_CAI_DAT_CHI_TIET.md`.
+> 🔧 Cần hướng dẫn cài đặt từng bước (VS Code + Claude Code, nạp skill, Git, Python/uv)? Xem [Bài 02 — Cài đặt & Hiểu AI Agent](02-cai-dat-va-hieu-ai-agent.md).
 
 ### Việc cần làm
 
 1. Tải repo khóa học về máy.
-2. Đọc `README.md` và `huong-dan/00_BAT_DAU_TU_DAY.md`.
-3. Đọc `huong-dan/10_AI_AGENT_VA_SUB_AGENT.md` để hiểu khái niệm nền tảng.
+2. Đọc `README.md` và [Bài 01 — Giới thiệu & Bắt đầu](01-gioi-thieu-va-bat-dau.md).
+3. Đọc [Bài 02 — Cài đặt & Hiểu AI Agent](02-cai-dat-va-hieu-ai-agent.md) để hiểu khái niệm nền tảng.
 4. Cài hoặc đăng nhập công cụ AI theo hướng dẫn của giảng viên.
-5. Kiểm tra có thể mở thư mục `skills/` và `tai-lieu-hoc-tap/`.
+5. Kiểm tra có thể mở thư mục `bo-skill/` và `du-lieu-mau/`.
 
 ### Sản phẩm cần có trước buổi 1
 
 - 📸 Ảnh chụp màn hình đã mở được repo.
 - 💡 Một đề tài hoặc ý tưởng nghiên cứu nháp.
-- ✍️ Một câu hỏi 5 dòng theo mẫu trong `huong-dan/00_BAT_DAU_TU_DAY.md`.
+- ✍️ Một câu hỏi 5 dòng theo mẫu trong [Bài 01 — Giới thiệu & Bắt đầu](01-gioi-thieu-va-bat-dau.md).
 
 ---
 

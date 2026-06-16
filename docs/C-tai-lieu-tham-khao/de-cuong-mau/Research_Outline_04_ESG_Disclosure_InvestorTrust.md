@@ -44,7 +44,7 @@ List of Appendices
 
 1.3. Scope and Sample
 
-1.3.1. Focus on VN-Index and HOSE Listed Companies
+1.3.1. Focus on HOSE and HNX Listed Companies (Ho Chi Minh Stock Exchange and Hanoi Stock Exchange)
 
 1.3.2. Sectoral Breakdown: Energy, Banking, Manufacturing
 

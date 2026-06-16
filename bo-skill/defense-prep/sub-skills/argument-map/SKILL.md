@@ -5,41 +5,101 @@ description: >
   phương pháp, kết quả và đóng góp để bảo vệ logic luận án.
 ---
 
-# Lập bản đồ lập luận
+# Lập bản đồ lập luận luận án
 
-## Mục Tiêu
+## Mục tiêu
 
-Giúp người dùng kết nối vấn đề, gap, lý thuyết, phương pháp, kết quả và đóng góp để
-bảo vệ logic luận án theo cách rõ ràng, từng bước, phù hợp học viên viết luận án tiến
-sĩ bằng tiếng Việt.
+Giúp nghiên cứu sinh dựng một bản đồ lập luận (argument map) cho toàn bộ luận án:
+mỗi luận điểm chính được chống đỡ bằng bằng chứng, có dự liệu phản biện và câu trả
+lời, đồng thời liên kết thành một mạch nhất quán giữa câu hỏi nghiên cứu, giả thuyết,
+kết quả và kết luận. Mục đích cuối cùng là khi hội đồng truy vấn bất kỳ điểm nào,
+người bảo vệ luôn lần ngược được về logic gốc.
 
-## Đầu Vào Tối Thiểu
+## Khi nào dùng
 
-Khi thiếu thông tin, hỏi tối đa 3 câu:
+- Khi cần kiểm tra tính nhất quán giữa các chương trước khi bảo vệ.
+- Khi sợ bị hỏi "phần này liên quan gì đến câu hỏi nghiên cứu của anh/chị?".
+- Khi một giả thuyết không được ủng hộ và cần chuẩn bị cách giải thích logic.
+- Khi viết phần Thảo luận hoặc Kết luận và cần đảm bảo mọi kết luận đều có gốc.
 
-1. Đề tài, lĩnh vực và bối cảnh nghiên cứu là gì?
-2. Người dùng đã có tài liệu, dữ liệu, bản nháp hoặc yêu cầu của trường chưa?
-3. Kết quả mong muốn là bảng, dàn ý, đoạn văn, checklist hay kế hoạch hành động?
+## Nội dung chuyên môn
 
-## Quy Trình
+### Cấu trúc một đơn vị lập luận
 
-1. Làm rõ mục tiêu và phạm vi nhiệm vụ.
-2. Kiểm tra dữ liệu đầu vào, nguồn hoặc bản nháp người dùng cung cấp.
-3. Thực hiện nhiệm vụ theo từng bước nhỏ, giải thích bằng tiếng Việt dễ hiểu.
-4. Đánh dấu điểm cần kiểm tra lại thay vì tự bịa nguồn, số liệu hoặc quy định.
-5. Kết thúc bằng checklist ngắn để người dùng tự kiểm tra trước khi nộp.
+Mỗi luận điểm gồm bốn thành phần. Hãy dựng theo khung sau cho từng luận điểm:
 
-## Checklist Chất Lượng
+```text
+LUẬN ĐIỂM (Claim): [Phát biểu khẳng định cần bảo vệ]
+  └─ BẰNG CHỨNG (Evidence): [Dữ liệu, kết quả phân tích, trích dẫn tài liệu nền]
+  └─ LẬP LUẬN NỀN (Warrant): [Vì sao bằng chứng này dẫn tới luận điểm]
+  └─ PHẢN BIỆN DỰ LIỆU (Rebuttal): [Hội đồng có thể bắt bẻ điều gì?]
+  └─ TRẢ LỜI PHẢN BIỆN (Response): [Cách bảo vệ hoặc thừa nhận có điều kiện]
+```
 
-- [ ] Kết quả bám đúng đề tài và giai đoạn nghiên cứu.
-- [ ] Thuật ngữ tiếng Anh, nếu có, được giải thích bằng tiếng Việt.
-- [ ] Không tạo nguồn giả, DOI giả, số liệu giả hoặc yêu cầu không có căn cứ.
-- [ ] Có nêu rõ điểm cần người dùng hoặc giảng viên xác nhận thêm.
-- [ ] Kết quả có thể dùng tiếp trong skill chính `defense-prep`.
+### Mạch nhất quán xuyên suốt luận án
 
-## Kết Quả Đề Xuất
+Lập bảng "đường truyền logic" để kiểm tra mỗi mắt xích đều khớp:
 
-- Bảng hoặc dàn ý theo nhiệm vụ.
-- Gợi ý chỉnh sửa hoặc bước tiếp theo.
-- Checklist kiểm tra nhanh.
+| Câu hỏi NC | Giả thuyết | Phương pháp kiểm định | Kết quả | Kết luận tương ứng |
+|---|---|---|---|---|
+| CH1 |  |  |  |  |
+| CH2 |  |  |  |  |
+| CH3 |  |  |  |  |
+
+Quy tắc kiểm tra: mỗi hàng phải đọc được trọn vẹn từ trái sang phải. Nếu có ô trống,
+hoặc kết luận không truy được về câu hỏi nghiên cứu, đó là điểm yếu hội đồng dễ khai
+thác.
+
+### Bản đồ tổng (sơ đồ cây)
+
+```text
+VẤN ĐỀ NGHIÊN CỨU
+   │
+   ├─ KHOẢNG TRỐNG (Gap): điều giới học thuật chưa biết
+   │
+   ├─ CÂU HỎI NGHIÊN CỨU: CH1, CH2, CH3
+   │      │
+   │      └─ GIẢ THUYẾT/MỆNH ĐỀ: H1, H2, H3
+   │             │
+   │             └─ KHUNG LÝ THUYẾT: cơ chế giải thích
+   │                    │
+   │                    └─ PHƯƠNG PHÁP: cách kiểm định
+   │                           │
+   │                           └─ KẾT QUẢ: ủng hộ / không ủng hộ
+   │                                  │
+   │                                  └─ ĐÓNG GÓP: lý thuyết + thực tiễn
+   │
+   └─ KẾT LUẬN: trả lời lại đúng câu hỏi đã đặt ra ban đầu
+```
+
+### Xử lý giả thuyết không được ủng hộ
+
+Khi H bị bác, không bỏ trống mà chuẩn bị ba hướng giải thích: (1) điều kiện biên/bối
+cảnh, (2) vấn đề đo lường hoặc cỡ mẫu, (3) lý thuyết cần được điều chỉnh. Mỗi hướng
+ghi một câu trả lời sẵn.
+
+## Quy trình các bước
+
+1. Liệt kê toàn bộ luận điểm chính (thường 3-6) mà luận án khẳng định.
+2. Với mỗi luận điểm, điền đủ bốn thành phần Claim–Evidence–Warrant–Response.
+3. Dựng bảng "đường truyền logic" và kiểm tra từng hàng đọc trọn vẹn.
+4. Vẽ sơ đồ cây tổng để thấy mọi nhánh đều quy về câu hỏi và kết luận.
+5. Đánh dấu mắt xích yếu (ô trống, kết luận vượt quá dữ liệu) và chuẩn bị câu trả lời.
+6. Đối chiếu kết luận cuối với câu hỏi gốc: chúng phải trả lời đúng nhau.
+
+## Đầu ra
+
+- Một sơ đồ cây lập luận của toàn luận án.
+- Bảng "đường truyền logic" Câu hỏi → Giả thuyết → Phương pháp → Kết quả → Kết luận.
+- Danh sách mắt xích yếu kèm câu trả lời phòng thủ đã chuẩn bị.
 - Gợi ý lưu kết quả vào `kho-tri-thuc/outputs` nếu là sản phẩm quan trọng.
+
+## Lưu ý liêm chính
+
+- Bản đồ lập luận phải phản ánh đúng dữ liệu thật; không "kéo" kết luận vượt quá
+  bằng chứng để nghe thuyết phục hơn.
+- Không bịa trích dẫn hay tài liệu nền để lấp chỗ trống lập luận warrant.
+- Khi một giả thuyết không được ủng hộ, trình bày trung thực thay vì che giấu hay
+  diễn giải lại dữ liệu cho khớp.
+- Mọi nội dung do AI gợi ý đều phải được nghiên cứu sinh kiểm chứng lại trước khi đưa
+  vào luận án.

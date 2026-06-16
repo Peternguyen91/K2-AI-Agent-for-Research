@@ -5,41 +5,91 @@ description: >
   thuyết, phương pháp, kết quả, thảo luận và tuân thủ tạp chí.
 ---
 
-# Phản biện bản thảo bài báo
+# Phản Biện Một Bản Thảo Bài Báo
 
 ## Mục Tiêu
 
-Giúp người dùng đánh giá đóng góp, lý thuyết, phương pháp, kết quả, thảo luận và tuân
-thủ tạp chí theo cách rõ ràng, từng bước, phù hợp học viên viết luận án tiến sĩ bằng
-tiếng Việt.
+Giúp người dùng phản biện một bản thảo bài báo một cách công bằng và xây dựng:
+chỉ ra điểm mạnh, nêu vấn đề cụ thể kèm lý do tại sao quan trọng, và đề xuất cách
+sửa có thể hành động. Trọng tâm là tính mới, độ chặt của phương pháp và tính
+trung thực trong diễn giải kết quả.
 
-## Đầu Vào Tối Thiểu
+## Khi Nào Dùng
 
-Khi thiếu thông tin, hỏi tối đa 3 câu:
+- Người dùng cần peer review một manuscript trước khi nộp hoặc khi được mời review.
+- Cần đánh giá tính mới (novelty) so với literature hiện có.
+- Nghi ngờ có lỗi thống kê, p-hacking, HARKing hoặc selective reporting.
+- Cần viết nhận xét theo cấu trúc major / minor để gửi tác giả hoặc tạp chí.
 
-1. Đề tài, lĩnh vực và bối cảnh nghiên cứu là gì?
-2. Người dùng đã có tài liệu, dữ liệu, bản nháp hoặc yêu cầu của trường chưa?
-3. Kết quả mong muốn là bảng, dàn ý, đoạn văn, checklist hay kế hoạch hành động?
+## Nội Dung Chuyên Môn
 
-## Quy Trình
+### Khung phản biện 5 trục
 
-1. Làm rõ mục tiêu và phạm vi nhiệm vụ.
-2. Kiểm tra dữ liệu đầu vào, nguồn hoặc bản nháp người dùng cung cấp.
-3. Thực hiện nhiệm vụ theo từng bước nhỏ, giải thích bằng tiếng Việt dễ hiểu.
-4. Đánh dấu điểm cần kiểm tra lại thay vì tự bịa nguồn, số liệu hoặc quy định.
-5. Kết thúc bằng checklist ngắn để người dùng tự kiểm tra trước khi nộp.
+| Trục | Câu hỏi cốt lõi | Lỗi thường gặp |
+|---|---|---|
+| Tính mới | Bài này thêm gì mới so với cái đã biết? | Chỉ đổi bối cảnh / mẫu, lặp lại nghiên cứu cũ |
+| Câu hỏi NC | RQ có rõ, trả lời được, đáng làm không? | RQ mơ hồ, không khớp với tiêu đề/abstract |
+| Phương pháp | Thiết kế có trả lời đúng RQ không? | Mẫu không đại diện, thiếu biện minh cỡ mẫu, đo lường yếu |
+| Kết quả | Kết quả có khớp dữ liệu và phân tích không? | Thiếu effect size/CI, bảng hình không nhất quán với chữ |
+| Thảo luận & hạn chế | Diễn giải có vượt quá bằng chứng không? | Overclaim, dùng ngôn ngữ nhân quả với dữ liệu tương quan |
 
-## Checklist Chất Lượng
+### Nhận diện thao túng nghiên cứu
 
-- [ ] Kết quả bám đúng đề tài và giai đoạn nghiên cứu.
-- [ ] Thuật ngữ tiếng Anh, nếu có, được giải thích bằng tiếng Việt.
-- [ ] Không tạo nguồn giả, DOI giả, số liệu giả hoặc yêu cầu không có căn cứ.
-- [ ] Có nêu rõ điểm cần người dùng hoặc giảng viên xác nhận thêm.
-- [ ] Kết quả có thể dùng tiếp trong skill chính `critical-review`.
+- **p-hacking:** chạy nhiều phân tích/biến rồi chỉ báo cái p < 0,05. Dấu hiệu:
+  nhiều p ≈ 0,049; bậc tự do "thoáng"; không khai báo số phân tích đã thử.
+- **HARKing** (Hypothesizing After Results are Known): giả thuyết "đoán đúng"
+  một cách đáng ngờ, không có lý thuyết nền trước, viết như thể đã dự đoán từ đầu.
+- **Selective reporting:** outcome trong method khác outcome báo cáo; thiếu biến
+  đã đo; không có dữ liệu/khai báo trong khi nói "đầy đủ". Đối chiếu với
+  pre-registration nếu có.
+- **Cờ đỏ phụ:** thiếu báo cáo bias, thiếu biến kiểm soát, làm tròn p đáng ngờ,
+  cỡ mẫu nhỏ nhưng nhiều phép so sánh không hiệu chỉnh.
 
-## Kết Quả Đề Xuất
+### Mẫu nhận xét theo cấu trúc
 
-- Bảng hoặc dàn ý theo nhiệm vụ.
-- Gợi ý chỉnh sửa hoặc bước tiếp theo.
-- Checklist kiểm tra nhanh.
-- Gợi ý lưu kết quả vào `kho-tri-thuc/outputs` nếu là sản phẩm quan trọng.
+```text
+Tóm tắt chung (Summary):
+[2–4 câu mô tả đề tài, phương pháp, đóng góp và nhận định tổng thể]
+
+Điểm mạnh (Strengths):
+- [2–4 điểm cụ thể]
+
+Major comments (ảnh hưởng validity / contribution / interpretation):
+M1. Vấn đề: ...
+    Vì sao quan trọng: ...
+    Đề xuất sửa: ...
+M2. ...
+
+Minor comments (diễn đạt, format, citation, bảng/hình):
+m1. ...
+m2. ...
+
+Khuyến nghị: Accept / Minor revision / Major revision / Reject
+```
+
+## Quy Trình Các Bước
+
+1. Đọc abstract + tiêu đề, xác định RQ và claim chính của bài.
+2. Đối chiếu novelty với literature: bài thêm gì mới một cách thực chất?
+3. Soi phương pháp theo trục: thiết kế, mẫu, đo lường, phân tích.
+4. Kiểm tra kết quả: effect size, CI, model fit, tính nhất quán bảng–hình–chữ.
+5. Rà dấu hiệu p-hacking / HARKing / selective reporting.
+6. Đánh giá thảo luận: có overclaim, ngôn ngữ nhân quả sai, hạn chế trung thực?
+7. Viết nhận xét theo mẫu major/minor + khuyến nghị.
+
+## Đầu Ra
+
+- Bản nhận xét đầy đủ theo mẫu (summary, strengths, major, minor, recommendation).
+- Danh sách major comments, mỗi điểm gồm: vấn đề – vì sao quan trọng – cách sửa.
+- Cờ đỏ liêm chính (nếu có) kèm bằng chứng quan sát được.
+- Khuyến nghị quyết định cuối kèm lý do.
+
+## Lưu Ý Liêm Chính
+
+- Phản biện vấn đề học thuật, không công kích cá nhân tác giả.
+- Mọi nhận xét nên dẫn trang/dòng/đoạn cụ thể khi có thể.
+- Major comments phải tập trung vào validity, contribution, interpretation —
+  không yêu cầu sửa quá mức ngoài phạm vi nghiên cứu.
+- Khi nghi ngờ thao túng dữ liệu, mô tả *quan sát* (ví dụ "outcome trong method
+  khác kết quả") thay vì kết tội; đề nghị làm rõ thay vì quy chụp gian lận.
+- "Suggested fix" phải cụ thể, không chỉ viết "cần cải thiện".

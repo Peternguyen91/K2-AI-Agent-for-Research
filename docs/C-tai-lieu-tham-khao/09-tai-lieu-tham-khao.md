@@ -22,7 +22,7 @@
 2. **Phương pháp làm việc với AI** — quy trình 6 bước chuẩn để dùng bộ skill.
 3. **Chuẩn luận án tiến sĩ tại Việt Nam** — khung cấu trúc và mẫu viết theo hướng gần với yêu cầu của các trường, viện tại Việt Nam.
 
-> 💡 Nếu bạn theo khóa học có giảng viên (VS Code + Claude Code), lịch lớp chính thức 4 buổi theo công cụ nằm trong `tai-lieu-hoc-tap/giao-trinh/README.md`. Tài liệu này **bổ trợ** cho giáo trình đó.
+> 💡 Nếu bạn theo khóa học có giảng viên (VS Code + Claude Code), lịch lớp chính thức 4 buổi nằm trong thư mục [B. Bài học 4 buổi](../B-bai-hoc-4-buoi/). Tài liệu này **bổ trợ** cho giáo trình đó.
 
 ---
 
@@ -435,6 +435,8 @@ Phụ lục
 
 > 💡 Một số trường có thể gộp hoặc tách chương khác đi. Ví dụ, có nơi dùng cấu trúc **5 phần**: Mở đầu, Tổng quan tài liệu, Phương pháp nghiên cứu, Kết quả và thảo luận, Kết luận và kiến nghị. Vì vậy, **không tự ý đổi cấu trúc nếu trường đã có mẫu riêng**.
 
+> 📌 **Lưu ý:** các đề cương mẫu trong repo dùng cấu trúc **nhiều nghiên cứu (multi-study, ~7 chương)** nên khác với mẫu mặc định ở trên; học viên chọn cấu trúc theo quy định trường và loại đề tài, **không bắt buộc** theo mẫu.
+
 ---
 
 ### 🎯 Vai trò của từng phần
@@ -589,6 +591,8 @@ Phần phương pháp cần đủ thông tin để hội đồng **hiểu và ki
 ## 📁 Đề cương mẫu
 
 Tham khảo **10 đề cương mẫu** (5 tiếng Việt + 5 tiếng Anh) trong thư mục [`de-cuong-mau/`](de-cuong-mau/):
+
+> ℹ️ **Lưu ý:** 5 file `Research_Outline_*` là **bản mẫu tiếng Anh** để học viên đối chiếu thuật ngữ học thuật quốc tế và phục vụ công bố/abstract tiếng Anh; 5 file `De_Cuong_*` là bản tiếng Việt tương ứng. Việc có bản tiếng Anh **không mâu thuẫn** định hướng "tài liệu chính 100% tiếng Việt".
 
 ### 🇻🇳 Đề cương tiếng Việt
 

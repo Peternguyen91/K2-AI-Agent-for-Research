@@ -65,11 +65,13 @@ flowchart TD
 | Thứ cần có | Ghi chú |
 |---|---|
 | VS Code + Claude Code (đã thấy skill `data-analysis`) | Gõ "liệt kê skill" để kiểm tra |
-| File dữ liệu CSV | `du-lieu-mau/khao-sat/khao-sat-nang-luc-so.csv` |
+| File dữ liệu CSV | `du-lieu-mau/khao-sat/khao-sat-doi-moi-dnnvv.csv` |
 | Đề bài + mô tả dữ liệu | `DE_BAI_THUC_HANH.md` và `MO_TA_DU_LIEU.md` cùng thư mục |
 | Skill custom bạn tạo ở Buổi 2 | Để áp vào việc thật ở cuối buổi |
 
-> ℹ️ **Lưu ý:** bộ CSV này là dữ liệu giả lập, **cố tình cài sẵn lỗi** (tuổi 199, giới tính ghi lung tung…) để bạn tập làm sạch. Đừng ngạc nhiên khi thấy giá trị vô lý.
+> ℹ️ **Lưu ý:** bộ CSV này là dữ liệu giả lập, **cố tình cài sẵn lỗi** (ô trống, giá trị ngoài thang 1–5…) để bạn tập làm sạch. Đừng ngạc nhiên khi thấy giá trị vô lý.
+
+> 📂 **Dữ liệu và đề bài đầy đủ ở `du-lieu-mau/khao-sat/`** (kèm bảng mô tả dữ liệu và kết quả mong đợi để tự chấm).
 
 ### Hai cấp độ thực hành
 
@@ -82,11 +84,11 @@ flowchart TD
 
 **BƯỚC 1.** Mở **VS Code**, mở thư mục dự án, mở panel **Claude Code**.
 
-**BƯỚC 2.** Mở sẵn ba file để tiện đối chiếu: dữ liệu `khao-sat-nang-luc-so.csv`, đề bài `DE_BAI_THUC_HANH.md`, mô tả dữ liệu `MO_TA_DU_LIEU.md` (đều trong `du-lieu-mau/khao-sat/`).
+**BƯỚC 2.** Mở sẵn ba file để tiện đối chiếu: dữ liệu `khao-sat-doi-moi-dnnvv.csv`, đề bài `DE_BAI_THUC_HANH.md`, mô tả dữ liệu `MO_TA_DU_LIEU.md` (đều trong `du-lieu-mau/khao-sat/`).
 
 **BƯỚC 3.** Mỗi lần hỏi, **đính kèm file CSV** vào panel Claude Code trước khi gõ prompt.
 
-> 💡 **Mẹo:** nếu Claude trả số liệu không khớp đề bài, thường là nó chưa đọc đúng file. Nêu rõ đường dẫn `du-lieu-mau/khao-sat/khao-sat-nang-luc-so.csv` hoặc mở thư mục đó trong VS Code trước.
+> 💡 **Mẹo:** nếu Claude trả số liệu không khớp đề bài, thường là nó chưa đọc đúng file. Nêu rõ đường dẫn `du-lieu-mau/khao-sat/khao-sat-doi-moi-dnnvv.csv` hoặc mở thư mục đó trong VS Code trước.
 
 ---
 
@@ -99,7 +101,7 @@ Năm bước dưới đây tương ứng **Đề 1 → Đề 5** trong file đ�
 ```text
 Hãy dùng skill data-analysis.
 
-Tôi gửi kèm file du-lieu-mau/khao-sat/khao-sat-nang-luc-so.csv. Hãy:
+Tôi gửi kèm file du-lieu-mau/khao-sat/khao-sat-doi-moi-dnnvv.csv. Hãy:
 
 1) Kiểm tra chất lượng dữ liệu: giá trị thiếu, ngoại lai vô lý, giá trị
    không nhất quán ở cột phân loại, dòng trùng lặp.
@@ -109,22 +111,22 @@ Tôi gửi kèm file du-lieu-mau/khao-sat/khao-sat-nang-luc-so.csv. Hãy:
 Ngôn ngữ: tiếng Việt, có bảng rõ ràng.
 ```
 
-> ✅ **Kết quả mong đợi:** phát hiện khoảng **14 ô thiếu**, **4 ngoại lai** (tuổi 199, kinh nghiệm 99, IP2=7, DL3=0), **4 giá trị giới tính không nhất quán**, **2 dòng trùng**. Sau làm sạch còn khoảng **304–320 quan sát**.
+> ✅ **Kết quả mong đợi:** tổng **320 quan sát**; phát hiện **14 ô trống (missing)** và **4 giá trị ngoài thang 1–5** (R045 DL3=0, R110 KS1=0, R077 IP2=7, R203 IP4=9). Sau khi làm sạch theo cách listwise còn **302 quan sát**.
 
 ### BƯỚC 2 — Cronbach's alpha cho 3 thang đo
 
 ```text
 Trên dữ liệu đã làm sạch, hãy tính Cronbach's alpha cho ba thang đo:
 
-- Digital Leadership: DL1, DL2, DL3, DL4
-- Knowledge Sharing: KS1, KS2, KS3, KS4
-- Innovation Performance: IP1, IP2, IP3, IP4
+- Lãnh đạo số (Digital Leadership): DL1, DL2, DL3, DL4
+- Chia sẻ tri thức (Knowledge Sharing, biến trung gian): KS1, KS2, KS3, KS4
+- Hiệu quả đổi mới (Innovation Performance): IP1, IP2, IP3, IP4
 
 Với mỗi thang cho biết alpha tổng và alpha nếu loại từng item. Nhận xét
 thang nào đạt độ tin cậy tốt (thường yêu cầu alpha >= 0.7).
 ```
 
-> ✅ **Kết quả mong đợi:** alpha của cả ba thang khoảng **0.80–0.84**, đều đạt (≥ 0.7).
+> ✅ **Kết quả mong đợi:** DL ≈ **0.81**, KS ≈ **0.81**, IP ≈ **0.83** — cả ba thang đều đạt (≥ 0.7).
 
 ### BƯỚC 3 — Hồi quy DL lên IP
 
@@ -134,21 +136,25 @@ Tạo điểm trung bình mỗi thang đo (DL, KS, IP). Chạy hồi quy tuyến
 phương, và diễn giải ý nghĩa hệ số.
 ```
 
-> ✅ **Kết quả mong đợi:** hệ số DL khoảng **0.43**, **p < 0.001**, R bình phương khoảng **0.18–0.20**.
+> ✅ **Kết quả mong đợi:** hệ số DL (tổng tác động DL→IP) b ≈ **0.53** (beta chuẩn hóa ≈ **0.51**), **p < 0.001**, R bình phương ≈ **0.26**.
 
 ### BƯỚC 4 — Kiểm định trung gian của KS
 
 ```text
 Hãy kiểm định vai trò trung gian (mediation) của KS trong quan hệ
-DL -> IP theo Baron & Kenny kèm kiểm định hiệu ứng gián tiếp:
+DL -> IP, dùng khoảng tin cậy bootstrap 95% (Preacher-Hayes/PROCESS)
+làm phương pháp chính. Có thể nhắc Baron & Kenny chỉ như khung diễn
+giải trực giác về các đường a, b, c, c'.
 
 - Đường a: hồi quy KS theo DL.
 - Đường b và c': hồi quy IP theo DL và KS.
 - So sánh hệ số tổng c với hệ số trực tiếp c'.
-- Tính hiệu ứng gián tiếp a*b và nhận định loại trung gian.
+- Tính hiệu ứng gián tiếp a*b kèm khoảng tin cậy bootstrap 95% và
+  nhận định loại trung gian (nếu khoảng tin cậy không chứa 0 thì
+  hiệu ứng gián tiếp có ý nghĩa).
 ```
 
-> ✅ **Kết quả mong đợi:** kết luận là **trung gian một phần** — KS giải thích một phần tác động của DL lên IP.
+> ✅ **Kết quả mong đợi:** DL→KS a ≈ **0.48**; KS→IP b ≈ **0.32**; trực tiếp c′ ≈ **0.37**; gián tiếp a×b ≈ **0.15** (khoảng tin cậy bootstrap 95% không chứa 0). Kết luận: **trung gian một phần** — KS giải thích một phần tác động của DL lên IP.
 
 ### BƯỚC 5 — Viết báo cáo theo template
 
@@ -283,14 +289,14 @@ mục hiện tại.
 ## 📝 Phần 6 — Bài tập về nhà
 
 **Tổng thời lượng ước tính:** 90–120 phút.
-**Dữ liệu:** `du-lieu-mau/khao-sat/khao-sat-nang-luc-so.csv`.
+**Dữ liệu:** `du-lieu-mau/khao-sat/khao-sat-doi-moi-dnnvv.csv`.
 **Đáp án tự chấm** ở `DE_BAI_THUC_HANH.md`; **codebook** ở `MO_TA_DU_LIEU.md`.
 
 ### Bài 1 — Phân tích trọn vẹn Đề 1 đến Đề 4 (khoảng 50 phút)
 
 Đính kèm file CSV, làm tuần tự bốn đề và đối chiếu từng bước với kết quả mong đợi (dùng các prompt ở **Phần 2**).
 
-> ✅ **Kết quả mong đợi (tự chấm):** 14 ô thiếu, 4 outlier, 4 giá trị giới tính lỗi, 2 dòng trùng; alpha 0.80–0.84; hệ số DL khoảng 0.43 (p < 0.001); kết luận trung gian một phần.
+> ✅ **Kết quả mong đợi (tự chấm):** 320 quan sát, 14 ô trống, 4 giá trị ngoài thang 1–5, còn 302 quan sát sau làm sạch; alpha DL/KS/IP ≈ 0.81/0.81/0.83; tổng tác động DL→IP b ≈ 0.53 (p < 0.001, R² ≈ 0.26); gián tiếp a×b ≈ 0.15 → kết luận trung gian một phần.
 
 📦 **Sản phẩm cần nộp:** kết quả 4 đề kèm một dòng tự nhận xét "khớp / lệch nhẹ / lệch nhiều".
 

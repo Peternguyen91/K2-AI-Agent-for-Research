@@ -10,6 +10,7 @@
 *.pptx
 *.doc
 *.xls
+*.pdf
 
 # IDE
 .vscode/

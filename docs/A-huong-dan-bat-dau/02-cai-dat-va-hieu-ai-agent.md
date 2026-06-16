@@ -21,7 +21,7 @@
 
 # Phần 1 — Cài Đặt Môi Trường (Hướng Dẫn Chi Tiết)
 
-Tài liệu này là bản chi tiết từng bước cho học viên muốn **tự cài** môi trường trước khóa. Nếu lớp được giảng viên cài trực tiếp, bạn chỉ cần xem `00_CHUAN_BI_TRUOC_KHOA.md`. Đây là phần tốn thời gian nhất, nên hãy làm sớm và nhờ trợ giảng nếu vướng.
+Tài liệu này là bản chi tiết từng bước cho học viên muốn **tự cài** môi trường trước khóa. Nếu lớp được giảng viên cài trực tiếp, bạn chỉ cần xem [Bài 01](01-gioi-thieu-va-bat-dau.md). Đây là phần tốn thời gian nhất, nên hãy làm sớm và nhờ trợ giảng nếu vướng.
 
 Bạn sẽ cài **4 thứ**, theo đúng thứ tự sau:
 
@@ -40,7 +40,7 @@ Bạn sẽ cài **4 thứ**, theo đúng thứ tự sau:
 flowchart TD
     A["Mở VS Code"] --> B["Cài extension Claude Code (Anthropic)"]
     B --> C["Đăng nhập bằng tài khoản Claude Pro/Max"]
-    C --> D["Nạp 8 skill vào thư mục skills"]
+    C --> D["Nạp 8 skill từ bo-skill/ vào ~/.claude/skills/"]
     D --> E["Cài Git"]
     E --> F["Cài Python kèm uv"]
     F --> G["Kiểm tra lại tất cả bằng Bảng kiểm trước buổi 1"]
@@ -57,7 +57,7 @@ Claude Code là trợ lý AI chạy ngay trong VS Code. Nó chính là **"agent"
 2. Mở mục **Extensions**: bấm biểu tượng 4 ô vuông ở thanh bên trái, hoặc nhấn `Ctrl+Shift+X` (Windows) / `Cmd+Shift+X` (macOS).
 3. Gõ tìm **Claude Code**.
 4. Chọn extension chính thức của **Anthropic** rồi bấm **Install**.
-5. Sau khi cài, tìm biểu tượng **Spark** (tia sáng) ở thanh bên để mở khung trò chuyện của Claude Code.
+5. Sau khi cài, tìm **biểu tượng Claude Code ở thanh bên trái VS Code (logo Claude/Anthropic)** để mở khung trò chuyện của Claude Code.
 6. Lần đầu mở, Claude Code sẽ yêu cầu **đăng nhập**. Chọn đăng nhập bằng tài khoản **Claude Pro/Max** (không cần "API key"). Làm theo cửa sổ đăng nhập hiện ra.
 
 > ✅ **Kiểm tra thành công:** mở khung Claude Code và gõ thử câu sau:
@@ -68,7 +68,7 @@ Claude Code là trợ lý AI chạy ngay trong VS Code. Nó chính là **"agent"
 
 | Lỗi thường gặp | Cách xử lý |
 | --- | --- |
-| Không thấy biểu tượng Spark | Đóng và mở lại VS Code sau khi cài extension |
+| Không thấy biểu tượng Claude Code | Đóng và mở lại VS Code sau khi cài extension |
 | Không đăng nhập được | Kiểm tra gói Claude còn hiệu lực; thử đăng nhập lại |
 | Tìm thấy nhiều extension tên giống | Chọn đúng bản của nhà phát hành **Anthropic** |
 
@@ -82,7 +82,7 @@ Trong Claude Code, skill được nhận diện khi nằm trong thư mục `~/.c
 
 Cách dễ nhất: **nhờ chính Claude Code chép giúp**. Mở repo khóa học trong VS Code (menu **File → Open Folder** rồi chọn thư mục repo đã tải), sau đó gõ:
 
-> *"Hãy chép toàn bộ 8 thư mục skill trong thư mục `skills/` của dự án này vào thư mục `~/.claude/skills/` giúp tôi. Nếu thư mục `~/.claude/skills` chưa có thì tạo mới. Sau đó liệt kê lại các skill đã chép."*
+> *"Hãy chép toàn bộ 8 thư mục skill trong thư mục `bo-skill/` của dự án này vào thư mục `~/.claude/skills/` giúp tôi. Nếu thư mục `~/.claude/skills` chưa có thì tạo mới. Sau đó liệt kê lại các skill đã chép."*
 
 Claude Code sẽ tự thực hiện và báo lại. **Khởi động lại VS Code** để chắc chắn skill được nhận.
 
@@ -90,7 +90,7 @@ Claude Code sẽ tự thực hiện và báo lại. **Khởi động lại VS Co
 
 1. Mở thư mục người dùng của bạn.
 2. Tìm (hoặc tạo) thư mục `.claude`, bên trong tạo thư mục `skills`.
-3. Chép cả 8 thư mục trong `skills/` của repo vào `~/.claude/skills/`.
+3. Chép cả 8 thư mục trong `bo-skill/` của repo vào `~/.claude/skills/`.
 
 > ✅ **Kiểm tra thành công:** mở một dự án bất kỳ trong VS Code và gõ:
 >
@@ -98,7 +98,7 @@ Claude Code sẽ tự thực hiện và báo lại. **Khởi động lại VS Co
 >
 > Nếu Claude trả lời theo quy trình nhiều bước (xác định phạm vi, từ khóa, chuỗi tìm kiếm, tiêu chí chọn/loại) thì skill đã hoạt động.
 
-> 📌 **Lưu ý:** bộ skill này cũng có thể nạp vào **Claude.ai / Desktop** bằng file zip (xem `huong-dan/01_CAI_DAT.md`). Trong khóa học này ta dùng cách filesystem ở trên vì làm việc trong VS Code.
+> 📌 **Lưu ý:** ngoài cách trên, bộ skill còn có thể nạp vào **Claude.ai / Desktop** bằng file zip — đây chỉ là phương án bổ trợ cho thao tác nhẹ. Trong khóa học này ta dùng cách filesystem ở trên (chép `bo-skill/` vào `~/.claude/skills/`) vì làm việc trong VS Code.
 
 ---
 
@@ -137,7 +137,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 **Windows (PowerShell):**
 
-```bash
+```powershell
 winget install astral-sh.uv
 ```
 
@@ -155,7 +155,7 @@ uv --version
 
 ## ☑️ Bảng Kiểm Trước Buổi 1
 
-- [ ] Mở được khung Claude Code (biểu tượng Spark) trong VS Code và đã đăng nhập.
+- [ ] Mở được khung Claude Code (biểu tượng Claude Code ở thanh bên trái VS Code) và đã đăng nhập.
 - [ ] Gọi thử skill `literature-review` và Claude trả lời theo quy trình.
 - [ ] Gõ `git --version` ra số phiên bản.
 - [ ] Gõ `uv --version` ra số phiên bản (nếu theo phần Chuyên sâu).
@@ -219,7 +219,7 @@ Hãy hình dung trợ lý của bạn có một **tủ hồ sơ nghề**. Mỗi 
 
 Khi bạn nói *"Hãy dùng skill `literature-review`..."*, trợ lý mở đúng ngăn đó, đọc cẩm nang, rồi làm theo quy trình chuyên nghiệp trong đó (các bước, checklist, chuẩn PRISMA, cách tìm research gap...). Nhờ vậy kết quả **bài bản và nhất quán**, chứ không trả lời tùy hứng.
 
-Bộ này có **8 skill**, tương ứng 8 việc lớn trong hành trình nghiên cứu. Xem bảng đầy đủ trong `README` và cách gọi từng skill trong `04_CACH_DUNG_SKILL.md`.
+Bộ này có **8 skill**, tương ứng 8 việc lớn trong hành trình nghiên cứu. Xem bảng đầy đủ trong `README` và cách gọi từng skill trong [Bài 04 — Sổ tay 8 Skill](04-so-tay-su-dung-skill.md).
 
 > 📌 **Một điều quan trọng:** AI **tự nhận ra** nên dùng skill nào dựa trên phần mô tả (description) của skill. Nhưng khi mới học, bạn **nên gọi tên skill rõ ràng** trong câu yêu cầu để chắc chắn AI đi đúng quy trình.
 
@@ -299,17 +299,19 @@ Hai từ này nghe giống nhau nhưng **KHÁC nhau**:
 | **Sub-skill** | Một *bước nhỏ* nằm trong một skill lớn (chia theo công việc) | Trong `literature-review`: bước "tạo từ khóa", bước "lập ma trận tài liệu" |
 | **Sub-agent** | Một *trợ lý phụ* được giao làm một phần việc (chia theo người làm) | Một trợ lý phụ chuyên đọc và tóm tắt 10 bài báo |
 
-> 📌 Nói gọn: **sub-skill là "việc gì", sub-agent là "ai làm việc đó".** Bản đồ sub-skill chi tiết cho 8 skill nằm trong `lo-trinh-nang-cap/02_BAN_DO_SUB_SKILL.md`.
+> 📌 Nói gọn: **sub-skill là "việc gì", sub-agent là "ai làm việc đó".** Bản đồ sub-skill chi tiết cho 8 skill thuộc phần nâng cao (tự chọn).
 
-## 6. Trên Claude Bạn Sẽ Thấy Gì?
+## 6. Trên Claude Code Bạn Sẽ Thấy Gì?
 
-Lớp học này dùng **Claude (Claude.ai hoặc app Claude Desktop)**. Với người dùng thông thường, trải nghiệm thực tế là:
+Khóa học này dùng **Claude Code chạy trong VS Code** làm môi trường chính. Với người dùng thông thường, trải nghiệm thực tế là:
 
-- Bạn trò chuyện với **một Agent chính** (chính là Claude).
-- Bạn **nạp 8 skill** vào Claude (xem `01_CAI_DAT.md`). Sau đó Claude tự dùng skill phù hợp khi bạn yêu cầu.
-- Khi gặp việc lớn, Claude có thể tự chia nhỏ và xử lý nhiều bước. Bạn sẽ thấy nó "suy nghĩ", tìm web, đọc file bạn tải lên, rồi tạo kết quả.
+- Bạn trò chuyện với **một Agent chính** (chính là Claude Code) ngay trong khung trò chuyện của VS Code.
+- Bạn **nạp 8 skill** bằng cách chép các thư mục trong `bo-skill/` vào `~/.claude/skills/` (xem phần Cài đặt môi trường ở đầu bài này). Sau đó Claude Code tự dùng skill phù hợp khi bạn yêu cầu.
+- Khi gặp việc lớn, Claude Code có thể tự chia nhỏ và xử lý nhiều bước. Bạn sẽ thấy nó "suy nghĩ", tìm web, đọc file bạn tải lên, rồi tạo kết quả.
 
-> 💡 Cơ chế **nhiều sub-agent chạy song song** ở dạng đầy đủ và nhìn thấy rõ nhất khi dùng **Claude Code** (công cụ dòng lệnh, dành cho người đã quen kỹ thuật). Phần này thuộc **Cấp 4 dành cho giảng viên/trợ giảng** — xem `lo-trinh-nang-cap`. Học viên mới **không cần** tự dựng sub-agent; chỉ cần hiểu khái niệm để biết AI đang làm gì phía sau.
+> 💡 **Claude Cowork / Claude Desktop / Claude.ai** chỉ là phương án bổ trợ cho các thao tác nhẹ (việc nhanh, không cần file trên máy); khóa học không dùng chúng làm môi trường chính.
+
+> 💡 Cơ chế **nhiều sub-agent chạy song song** hiển thị rõ nhất khi dùng **Claude Code trong VS Code**. Học viên mới **không cần** tự dựng sub-agent; chỉ cần hiểu khái niệm để biết AI đang làm gì phía sau. Đây là phần nâng cao (tự chọn).
 
 ## 7. Một Vòng Làm Việc Điển Hình (Đọc Để Hình Dung)
 

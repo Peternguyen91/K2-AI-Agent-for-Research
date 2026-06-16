@@ -37,7 +37,7 @@ Phần này giải thích các thuật ngữ thường gặp bằng tiếng Vi�
 | **Workflow** | Quy trình làm việc từng bước. |
 | **Template** | Mẫu có sẵn để điền thông tin. |
 
-> 💡 **Muốn hiểu sâu hơn** ba khái niệm Agent, Skill và Sub-agent? Đọc thêm tài liệu `10_AI_AGENT_VA_SUB_AGENT.md`.
+> 💡 **Muốn hiểu sâu hơn** ba khái niệm Agent, Skill và Sub-agent? Đọc thêm [Bài 02 — Cài đặt & Hiểu AI Agent](02-cai-dat-va-hieu-ai-agent.md).
 
 ### 1.2. Thuật ngữ về Repo (kho mã trên GitHub)
 
@@ -318,7 +318,7 @@ Gợi ý nhanh:
 
 Hãy kiểm tra theo thứ tự:
 
-1. Bạn đã sao chép đúng thư mục `skills` chưa?
+1. Bạn đã sao chép đúng thư mục `bo-skill` chưa?
 2. Mỗi skill có file `SKILL.md` bên trong chưa?
 3. Bạn đã khởi động lại ứng dụng AI chưa?
 4. Bạn có nhắc tên skill trong câu hỏi chưa?
@@ -393,7 +393,7 @@ Người quản lý repo sẽ cập nhật bản chính để cả lớp dùng t
 
 1. Tải lại file ZIP mới từ GitHub.
 2. Giải nén.
-3. Sao chép lại thư mục `skills`.
+3. Sao chép lại thư mục `bo-skill`.
 4. Dán đè vào thư mục skill của ứng dụng.
 5. Khởi động lại ứng dụng.
 
@@ -403,7 +403,7 @@ Người quản lý repo sẽ cập nhật bản chính để cả lớp dùng t
 2. Chọn repo.
 3. Bấm **Fetch origin**.
 4. Bấm **Pull origin** nếu có cập nhật.
-5. Sao chép lại thư mục `skills` vào ứng dụng nếu cần.
+5. Sao chép lại thư mục `bo-skill` vào ứng dụng nếu cần.
 
 ---
 
