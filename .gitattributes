@@ -1,0 +1,6 @@
+# Chuẩn hóa kết thúc dòng
+* text=auto eol=lf
+
+# Đánh dấu tài liệu để GitHub Linguist phân loại đúng
+docs/** linguist-documentation
+*.md linguist-detectable=true

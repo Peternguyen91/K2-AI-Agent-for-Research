@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Office
+*.docx
+*.xlsx
+*.pptx
+*.doc
+*.xls
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Node
+node_modules/
+npm-debug.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+ENV/
+
+# OS
+Thumbs.db
+.env.local
+
+# Temporary
+.temp/
+*.tmp
