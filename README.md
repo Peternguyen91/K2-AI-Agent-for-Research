@@ -1,4 +1,4 @@
-# 🎓 K2 — Bộ Kỹ Năng AI Cho Nghiên Cứu Tiến Sĩ
+# 🎓 K2 — Bộ Kỹ Năng AI Cho Nghiên Cứu Chuyên ngành/ Khoa học
 
 > Khóa học và bộ công cụ giúp **người mới** dùng **AI Agent** (Claude Code) để hỗ trợ nghiên cứu khoa học: tìm tài liệu, tổng quan, phân tích dữ liệu, viết và bảo vệ luận án.
 >
